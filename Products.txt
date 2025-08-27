@@ -1,0 +1,4 @@
+ProductID,   CategoryID,   ProductName,   Description,            Price.
+01           1             Smartphone     Infinix XO, 215, 8G     15,000.
+02           2             Television     TCL 32 inch              25,000.
+03           3             Smartwatch     Apple                    8000.
